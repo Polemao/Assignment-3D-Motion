@@ -1,0 +1,9 @@
+﻿metric,value,unit
+Frames,414.0,detected poses
+Window length,5.0,frames
+Polynomial order,2.0,Savitzky-Golay
+Baseline 2nd difference RMS,0.018347611764124073,m/frame^2
+Smoothed 2nd difference RMS,0.011956499504702919,m/frame^2
+Mean baseline-to-smoothed joint displacement,0.005029557263838478,m
+95th percentile joint displacement,0.01372880856241112,m
+Max smoothed foot reference abs,0.0,m
