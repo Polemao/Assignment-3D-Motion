@@ -1,0 +1,9 @@
+numpy
+scipy
+pandas
+matplotlib
+Pillow
+mediapipe==0.10.21
+opencv-python==4.11.0.86
+viser
+pytubefix==10.2.1
